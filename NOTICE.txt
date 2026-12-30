@@ -1,0 +1,5 @@
+Авторство и условия
+
+Gadzhidaudov Doctors Manager. Copyright (C) DG. Исходная версия 0.1.0 подготовлена DG (аккаунт gadzhidaudov в исходном readme). Выпуск 0.2.0 адаптирован для Site Production Library 9 ноября 2026 г. Изменения затронули авторизацию, публичную видимость, запись связей и жизненный цикл. Лицензия программы — GPL-2.0-or-later. Исходное уведомление приведено в файле LICENSE, полный текст GPL v2 — в COPYING.
+
+Version 0.2.1 was adapted for public distribution on 30 December 2026. The package uses the gadzhidaudov-doctors-manager folder and text domain.
